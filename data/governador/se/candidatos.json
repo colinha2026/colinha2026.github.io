@@ -10,8 +10,8 @@
    "Ocupação declarada ao TSE: empresário"
   ],
   "situacao": {
-   "tipo": "ver",
-   "texto": "Deferido, com recurso pendente (TSE, 16/12/2026)"
+   "tipo": "ok",
+   "texto": "Registro deferido (TSE, 16/12/2026)"
   },
   "patrimonio": null,
   "historico": {
@@ -50,11 +50,11 @@
     "contratado": 6213406.57,
     "pago": 4847223.69,
     "limite": 6226082.16,
-    "ate": "15/12/2026"
+    "ate": "16/12/2026"
    },
    "situacaoTSE": {
-    "tipo": "ver",
-    "texto": "Deferido, com recurso pendente",
+    "tipo": "ok",
+    "texto": "Registro deferido",
     "data": "16/12/2026"
    }
   }
@@ -108,7 +108,7 @@
     "pago": 348275.32,
     "limite": 6226082.16,
     "doadoresPF": 4,
-    "ate": "15/12/2026"
+    "ate": "16/12/2026"
    },
    "situacaoTSE": {
     "tipo": "alerta",
@@ -163,7 +163,7 @@
     "pago": 16544.57,
     "limite": 6226082.16,
     "doadoresPF": 2,
-    "ate": "15/12/2026"
+    "ate": "16/12/2026"
    },
    "situacaoTSE": {
     "tipo": "ok",
@@ -218,7 +218,7 @@
     "contratado": 164850.0,
     "pago": 164850.0,
     "limite": 6226082.16,
-    "ate": "15/12/2026"
+    "ate": "16/12/2026"
    },
    "situacaoTSE": {
     "tipo": "alerta",
@@ -239,7 +239,7 @@
   ],
   "situacao": {
    "tipo": "ver",
-   "texto": "Indeferido, com recurso (sub judice) (TSE, 16/12/2026)"
+   "texto": "Registro indeferido (TSE, 16/12/2026)"
   },
   "patrimonio": null,
   "historico": {
@@ -271,11 +271,11 @@
     "pago": 95738.05,
     "limite": 6226082.16,
     "doadoresPF": 4,
-    "ate": "15/12/2026"
+    "ate": "16/12/2026"
    },
    "situacaoTSE": {
-    "tipo": "ver",
-    "texto": "Indeferido, com recurso (sub judice)",
+    "tipo": "alerta",
+    "texto": "Registro indeferido",
     "data": "16/12/2026"
    }
   }
@@ -324,7 +324,7 @@
     "pago": 6731279.26,
     "limite": 6226082.16,
     "doadoresPF": 13,
-    "ate": "15/12/2026"
+    "ate": "16/12/2026"
    },
    "situacaoTSE": {
     "tipo": "ok",
